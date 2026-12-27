@@ -129,6 +129,19 @@ html[data-theme="dark"] body { background: #262820; }
   border-color: #b8d0b2;
   text-shadow: none;
 }
+/* Active tab: override the blue pill from styles.css with the sage community palette. */
+.tabs [role="tab"][aria-selected="true"] {
+  color: #34543a;
+  background: #dcebd6;
+  border-color: #b8d0b2;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 4px 12px -8px rgba(66, 90, 56, 0.45);
+}
+html[data-theme="dark"] .tabs [role="tab"][aria-selected="true"] {
+  color: #f4f8ee;
+  background: #4f6848;
+  border-color: #7d9a74;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 4px 12px -8px rgba(0, 0, 0, 0.6);
+}
 .community-hero {
   position: relative;
   display: flex;

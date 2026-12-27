@@ -22,7 +22,9 @@
     if (cls) n.className = cls;
     return n;
   }
-  function total(list) { return list.reduce(function (sum, e) { return sum + e.hours; }, 0); }
+  // Round to 2 decimals so sums like 0.1 + 0.2 show as 0.3, not 0.30000000000000004.
+  function roundHours(n) { return Math.round(n * 100) / 100; }
+  function total(list) { return roundHours(list.reduce(function (sum, e) { return sum + Number(e.hours); }, 0)); }
   function names() {
     return Array.from(new Set(entries.map(function (e) { return e.name; }))).sort();
   }
@@ -95,6 +97,8 @@
       activity: $("v-activity").value.trim(), supervisor: $("v-supervisor").value.trim()
     };
     if (!entry.name || !entry.activity) return showError("entry-error", "Enter a volunteer name and an activity.");
+    if (!Number.isFinite(entry.hours) || entry.hours <= 0) return showError("entry-error", "Enter hours greater than 0.");
+    entry.hours = roundHours(entry.hours);
     showError("entry-error");
     if (editing) entries[entries.indexOf(editing)] = entry;
     else entries.push(entry);
@@ -117,7 +121,9 @@
 
     var doc = el("article", "", "receipt");
     var head = el("div", "", "receipt-top"), who = el("div", "", "receipt-org");
-    if (org.logo) { var img = el("img", "", "receipt-logo"); img.src = org.logo; img.alt = ""; who.appendChild(img); }
+    if (typeof org.logo === "string" && org.logo.startsWith("data:image/")) {
+      var img = el("img", "", "receipt-logo"); img.src = org.logo; img.alt = ""; who.appendChild(img);
+    }
     who.appendChild(el("p", orgName, "receipt-org-name"));
     if (org.address) who.appendChild(el("p", org.address));
     head.appendChild(who);
