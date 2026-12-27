@@ -31,6 +31,17 @@
   }
   function clearLetter() { $("receipts").textContent = ""; $("print-letter").hidden = true; }
 
+  var editing = null;
+  function setEditing(entry) {
+    editing = entry;
+    $("add-button").textContent = entry ? "Save changes" : "Add entry";
+    $("cancel-edit").hidden = !entry;
+    ["name", "date", "hours", "activity", "supervisor"].forEach(function (f) {
+      if (entry) $("v-" + f).value = entry[f];
+      else if (f !== "date" && f !== "name") $("v-" + f).value = "";
+    });
+  }
+
   function render() {
     var body = $("log-body"), selected = $("l-name").value;
     body.textContent = "";
@@ -41,10 +52,15 @@
       btn.type = "button";
       btn.setAttribute("aria-label", "Delete entry for " + e.name + " on " + e.date);
       btn.addEventListener("click", function () {
+        if (editing === e) setEditing(null);
         entries.splice(entries.indexOf(e), 1);
         save(); clearLetter(); render();
       });
-      var td = el("td"); td.appendChild(btn); tr.appendChild(td);
+      var edit = el("button", "Edit", "btn btn-secondary");
+      edit.type = "button";
+      edit.setAttribute("aria-label", "Edit entry for " + e.name + " on " + e.date);
+      edit.addEventListener("click", function () { setEditing(e); $("v-name").focus(); });
+      var td = el("td", "", "row-actions"); td.appendChild(edit); td.appendChild(btn); tr.appendChild(td);
       body.appendChild(tr);
     });
     $("board").textContent = "";
@@ -80,10 +96,12 @@
     };
     if (!entry.name || !entry.activity) return showError("entry-error", "Enter a volunteer name and an activity.");
     showError("entry-error");
-    entries.push(entry);
-    save(); clearLetter(); render();
-    $("v-hours").value = ""; $("v-activity").value = "";
+    if (editing) entries[entries.indexOf(editing)] = entry;
+    else entries.push(entry);
+    save(); clearLetter(); render(); setEditing(null);
   });
+
+  $("cancel-edit").addEventListener("click", function () { setEditing(null); });
 
   $("letter-form").addEventListener("submit", function (ev) {
     ev.preventDefault();

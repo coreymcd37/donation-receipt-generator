@@ -1,10 +1,10 @@
 /* Light / dark theme toggle for Donation Receipt Generator.
-   Persists choice in localStorage ("drg-theme") and defaults to dark. */
+   Persists choice in localStorage ("drg-community-theme") and defaults to light. */
 (function () {
   "use strict";
-  var STORAGE_KEY = "drg-theme";
-  var DARK_COLOR = "#040712";
-  var LIGHT_COLOR = "#eef4ff";
+  var STORAGE_KEY = "drg-community-theme";
+  var DARK_COLOR = "#262820";
+  var LIGHT_COLOR = "#fcf8f0";
 
   function getTheme() {
     var attr = document.documentElement.getAttribute("data-theme");
