@@ -1067,3 +1067,22 @@ html[data-theme="light"] .receipt {
   .receipt thead th { background: #ffffff; border-bottom: 1.5px solid #1d4ed8; }
   .statement, .receipt thead th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ---------- Volunteer log ---------- */
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.stats .stat { flex-direction: row; align-items: center; gap: 1rem; }
+.stat strong { display: block; font-size: 2rem; color: var(--ink-strong); line-height: 1.1; }
+.stat span { color: var(--ink-muted); }
+.hero h1 { margin: 0.4rem 0 0; font-size: clamp(1.8rem, 5vw, 2.7rem); letter-spacing: -0.035em; color: var(--ink-strong); line-height: 1.15; }
+.duo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.35rem; align-items: start; }
+.board { display: grid; gap: 0.5rem; margin-bottom: 0.8rem; }
+.board-row { display: grid; grid-template-columns: 8rem 1fr 4rem; align-items: center; gap: 0.75rem; overflow-wrap: anywhere; }
+.board meter { width: 100%; height: 0.8rem; }
+.board meter::-webkit-meter-bar { background: var(--well); border: 1px solid var(--line); border-radius: 99px; }
+.board meter::-webkit-meter-optimum-value { background: linear-gradient(90deg, #1d4ed8, #38bdf8); border-radius: 99px; }
+.board meter::-moz-meter-bar { background: #38bdf8; }
+input[type="number"] { font: inherit; color: var(--ink); background: var(--well); border: 1px solid var(--well-border); border-radius: 11px; padding: 0.58rem 0.75rem; width: 100%; min-height: 2.7rem; box-shadow: var(--well-shadow); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .stats { grid-template-columns: 1fr; } }
+@media print { .stats, .duo { display: none; } }
