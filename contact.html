@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,7 @@
   <meta name="description" content="Request a feature, report an issue, suggest a new free nonprofit tool, or offer to contribute to the open-source Donation Receipt Generator.">
   <link rel="canonical" href="https://coreymcdaniel.github.io/donation-receipt-generator/contact.html">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#040712">
+  <meta name="theme-color" content="#fcf8f0">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Donation Receipt Generator">
   <meta property="og:title" content="Contact &amp; Tool Requests — Donation Receipt Generator">
@@ -20,14 +20,15 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem("drg-theme");
-        document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+        var saved = localStorage.getItem("drg-community-theme");
+        document.documentElement.setAttribute("data-theme", saved === "dark" ? "dark" : "light");
       } catch (e) {
-        document.documentElement.setAttribute("data-theme", "dark");
+        document.documentElement.setAttribute("data-theme", "light");
       }
     })();
   </script>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/community-theme.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,7 +45,7 @@
   <header class="site-header no-print">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
-        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="7" fill="#1d4ed8"/><path d="M9 7h14v18l-3.5-2.5L16 25l-3.5-2.5L9 25z" fill="#fff"/><path d="M12 12h8M12 16h8" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 32 32" width="36" height="36"><rect width="32" height="32" rx="7" fill="#477650"/><path d="M9 7h14v18l-3.5-2.5L16 25l-3.5-2.5L9 25z" fill="#fff"/><path d="M12 12h8M12 16h8" stroke="#477650" stroke-width="2" stroke-linecap="round"/></svg>
         <div>
           <p class="brand-name">Donation Receipt Generator</p>
           <p class="brand-tag">Print-ready 501(c)(3) receipts for nonprofits, churches, and community groups</p>
@@ -53,6 +54,7 @@
       <div class="header-controls">
         <nav class="site-nav" aria-label="Primary">
           <a class="nav-link" href="index.html">Generator</a>
+          <a class="nav-link" href="volunteer.html">Volunteer log</a>
           <a class="nav-link" href="contributors.html">Contributors</a>
           <a class="nav-link nav-link-cta" href="contact.html" aria-current="page">Have a request? Contact us</a>
         </nav>
@@ -68,7 +70,7 @@
   <main id="main" class="wrap">
     <section class="panel" aria-labelledby="contact-heading">
       <div class="panel-head">
-        <h1 id="contact-heading"><svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-mail-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-mail-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-mail-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-mail-shine)"/><rect x="9.5" y="12.5" width="21" height="15" rx="3" fill="#fff"/><path d="M11 14.2l9 6.6 9-6.6" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Have a request? Contact us</h1>
+        <h1 id="contact-heading"><svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-mail-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-mail-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-mail-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-mail-shine)"/><rect x="9.5" y="12.5" width="21" height="15" rx="3" fill="#fff"/><path d="M11 14.2l9 6.6 9-6.6" stroke="#477650" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Have a request? Contact us</h1>
       </div>
       <p class="lead">Tell us what would help your nonprofit save time — whether it is a tweak to this donation receipt generator, a bug you ran into, or an idea for the next free tool we should build.</p>
 
@@ -123,14 +125,14 @@
 
     <section class="panel" aria-labelledby="other-tools-heading">
       <div class="panel-head">
-        <h2 id="other-tools-heading"><svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tools-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-tools-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tools-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tools-shine)"/><rect x="9.5" y="15" width="21" height="14" rx="3" fill="#fff"/><path d="M16 15v-2.2A2.3 2.3 0 0 1 18.3 10.5h3.4A2.3 2.3 0 0 1 24 12.8V15" stroke="#bae6fd" stroke-width="2.3"/><path d="M9.5 21h21" stroke="#1d4ed8" stroke-width="2"/><rect x="17.8" y="19.3" width="4.4" height="3.6" rx="1" fill="#1d4ed8"/></svg> Other useful nonprofit tools</h2>
+        <h2 id="other-tools-heading"><svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tools-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-tools-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tools-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tools-shine)"/><rect x="9.5" y="15" width="21" height="14" rx="3" fill="#fff"/><path d="M16 15v-2.2A2.3 2.3 0 0 1 18.3 10.5h3.4A2.3 2.3 0 0 1 24 12.8V15" stroke="#d6e7cf" stroke-width="2.3"/><path d="M9.5 21h21" stroke="#477650" stroke-width="2"/><rect x="17.8" y="19.3" width="4.4" height="3.6" rx="1" fill="#477650"/></svg> Other useful nonprofit tools</h2>
       </div>
       <p class="hint" style="margin-bottom: 1rem;">Free, open-source resources and browser-based utilities built to help nonprofits and community groups work smoothly without subscriptions.</p>
 
       <div class="tools-grid">
         <a class="subcard tool-card" href="https://coreymcdaniel.github.io/philanthropy/">
           <div class="subcard-identity">
-            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tphil-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-tphil-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tphil-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tphil-shine)"/><path d="M20 28.5s-8.5-5.2-8.5-11.2a4.8 4.8 0 0 1 8.5-3 4.8 4.8 0 0 1 8.5 3c0 6-8.5 11.2-8.5 11.2z" fill="#fff"/></svg>
+            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tphil-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-tphil-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tphil-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tphil-shine)"/><path d="M20 28.5s-8.5-5.2-8.5-11.2a4.8 4.8 0 0 1 8.5-3 4.8 4.8 0 0 1 8.5 3c0 6-8.5 11.2-8.5 11.2z" fill="#fff"/></svg>
             <div>
               <h3 class="subcard-title">Nonprofit Funding &amp; Philanthropy Directory</h3>
               <p class="subcard-handle">coreymcdaniel.github.io/philanthropy</p>
@@ -142,7 +144,7 @@
 
         <a class="subcard tool-card" href="https://coreymcdaniel.github.io/invoice-lint/">
           <div class="subcard-identity">
-            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tinv-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-tinv-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tinv-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tinv-shine)"/><rect x="12" y="9.5" width="16" height="21" rx="2.6" fill="#fff"/><path d="M15.5 15h9M15.5 19.5h6M15.5 24l2.2 2.2 4.3-4.3" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tinv-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-tinv-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tinv-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tinv-shine)"/><rect x="12" y="9.5" width="16" height="21" rx="2.6" fill="#fff"/><path d="M15.5 15h9M15.5 19.5h6M15.5 24l2.2 2.2 4.3-4.3" stroke="#477650" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <div>
               <h3 class="subcard-title">Invoice Lint</h3>
               <p class="subcard-handle">coreymcdaniel.github.io/invoice-lint</p>
@@ -154,7 +156,7 @@
 
         <a class="subcard tool-card" href="https://coreymcdaniel.github.io/property-turnover-checklist/">
           <div class="subcard-identity">
-            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tprop-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-tprop-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tprop-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tprop-shine)"/><path d="M20 10.5l10 8.2h-2.5v10.3h-15V18.7H10l10-8.2z" fill="#fff"/><rect x="17.5" y="21.5" width="5" height="7.5" rx="1" fill="#1d4ed8"/></svg>
+            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-tprop-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-tprop-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-tprop-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-tprop-shine)"/><path d="M20 10.5l10 8.2h-2.5v10.3h-15V18.7H10l10-8.2z" fill="#fff"/><rect x="17.5" y="21.5" width="5" height="7.5" rx="1" fill="#477650"/></svg>
             <div>
               <h3 class="subcard-title">Property Turnover Checklist</h3>
               <p class="subcard-handle">coreymcdaniel.github.io/property-turnover-checklist</p>
@@ -166,7 +168,7 @@
 
         <a class="subcard tool-card" href="https://coreymcdaniel.github.io/a11y-motion-kit/">
           <div class="subcard-identity">
-            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-ta11y-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38bdf8"/><stop offset="48%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient><linearGradient id="i-ta11y-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-ta11y-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-ta11y-shine)"/><circle cx="20" cy="13.5" r="2.7" fill="#fff"/><path d="M12 18.2h16M20 18.2v5.5m0 0l-3.8 5.3M20 23.7l3.8 5.3" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="icon-3d" aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none"><defs><linearGradient id="i-ta11y-bg" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a9cba4"/><stop offset="48%" stop-color="#729b73"/><stop offset="100%" stop-color="#416549"/></linearGradient><linearGradient id="i-ta11y-shine" x1="20" y1="2" x2="20" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#i-ta11y-bg)" stroke="rgba(186,230,253,0.6)" stroke-width="1.2"/><path d="M12.5 2.5h15c5 0 9 4 9 9v3c-6 3.5-27 3.5-33 0v-3c0-5 4-9 9-9z" fill="url(#i-ta11y-shine)"/><circle cx="20" cy="13.5" r="2.7" fill="#fff"/><path d="M12 18.2h16M20 18.2v5.5m0 0l-3.8 5.3M20 23.7l3.8 5.3" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <div>
               <h3 class="subcard-title">A11y Motion Kit</h3>
               <p class="subcard-handle">coreymcdaniel.github.io/a11y-motion-kit</p>
